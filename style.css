@@ -43,6 +43,7 @@ body {
 				justify-content: center;
 				align-items: center;
 				flex-wrap: wrap;
+                padding-top: 2%;
 }
 
 .spacer {

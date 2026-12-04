@@ -2,10 +2,10 @@
     "posts" : [
         {
             "title": "Website Redesign",
-            "date": "sometime/2026",
+            "date": "12/3/2026",
             "tags" : "siteupdate",
-            "link": "/me/blog/read/?p=/me/blog/posts/2026/november/redesign",
-            "image" : "/me/blog/posts/2026/november/redesign/redesign.png"
+            "link": "/me/blog/read/?p=/me/blog/posts/2026/december/redesign",
+            "image" : "/me/blog/posts/2026/december/redesign/redesign.png"
         },
         {
             "title": "Housekeeping",

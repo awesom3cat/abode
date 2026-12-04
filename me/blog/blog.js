@@ -14,6 +14,7 @@ async function loadJSON() {
 
 
 // hey stupid, remember to add image support to the json file
+// hey me from a while ago - i did, i just forgot to remove this message lol
 async function generatePosts(posts) {
 	for (i = 0; i < posts.posts.length; i++) {
 		const a = document.createElement("a");
