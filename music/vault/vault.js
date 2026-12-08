@@ -7,11 +7,10 @@ async function loadJSON() {
     const response = await fetch("vault.json")
     const songs = await response.json();
 
-    generateDoohickies(songs)
+    generateAlbums(songs)
 }
 
-async function generateDoohickies(songs) {
-
+async function generateAlbums(songs) {
 
     for (i = 0; i < songs.songs.length; i++)
     {
