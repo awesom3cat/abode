@@ -1,0 +1,12 @@
+.cover {
+    width: 150px;
+}
+
+.album {
+    margin: 10px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}

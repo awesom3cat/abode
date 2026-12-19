@@ -2,9 +2,52 @@
     "albums" : [
         {
             "title" : "Logic Demos EP",
-            "description" : "a cover of c418's aria math except i suck at guitar and get out of time and add in some power chords cuz i have no talent and larp being good at this stupid instrument.",
-            "year" : "2026",
-            "link" : "2026/Aria math for metal heads.mp3"
+            "description" : "A bunch of songs i decided to release made in the program Logic Pro, I don't use Logic Pro anymore as I do not use macOS anymore.",
+            "cover" : "/music/released/LogicDemos/cover.png",
+            "released" : "3/15/2026",
+            "link" : "LogicDemos",
+            "songs" : [
+                {
+                    "1" : [
+                        {
+                            "title" : "awesomecat",
+                            "description" : "the first song i made after watching a video about basic music theory",
+                            "path" : ""
+                        }
+                    ],
+                    "2" : [
+                        {
+                            "title" : "Mess",
+                            "description" : "not gonna lie, i hate this song.",
+                            "path" : ""
+                        }
+                    ],
+                    "3" : [
+                        {
+                            "title" : "I'm not good at coming up with names",
+                            "description" : "A jungle/dnb song that I really enjoyed making",
+                            "path" : ""
+                        }
+                    ], 
+                    "4" : [
+                        {
+                            "title" : "tacemosewa",
+                            "description" : "the evil version of track one",
+                            "path" : ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title" : "fake album 2 test things",
+            "description" : "A bunch of songs i decided to release made in the program Logic Pro, I don't use Logic Pro anymore as I do not use macOS anymore.",
+            "cover" : "/music/released/LogicDemos/cover.png"
+        },
+        {
+            "title" : "fake album 3 test things",
+            "description" : "A bunch of songs i decided to release made in the program Logic Pro, I don't use Logic Pro anymore as I do not use macOS anymore.",
+            "cover" : "/music/released/LogicDemos/cover.png"
         }
     ]
 }
