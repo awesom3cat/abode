@@ -2,52 +2,37 @@
     "albums" : [
         {
             "title" : "Logic Demos EP",
-            "description" : "A bunch of songs i decided to release made in the program Logic Pro, I don't use Logic Pro anymore as I do not use macOS anymore.",
+            "artist" : "aw3somecat",
+            "description" : "A bunch of songs i decided to release made in the program Logic Pro, I don't use Logic Pro anymore as I do not use macOS anymore. <br> yes, this webpage looks very much thrown toghether, but i think it fits the EP, as it was also thrown together.",
             "cover" : "/music/released/LogicDemos/cover.png",
             "released" : "3/15/2026",
             "link" : "LogicDemos",
             "songs" : [
                 {
-                    "1" : [
-                        {
-                            "title" : "awesomecat",
-                            "description" : "the first song i made after watching a video about basic music theory",
-                            "path" : ""
-                        }
-                    ],
-                    "2" : [
-                        {
-                            "title" : "Mess",
-                            "description" : "not gonna lie, i hate this song.",
-                            "path" : ""
-                        }
-                    ],
-                    "3" : [
-                        {
-                            "title" : "I'm not good at coming up with names",
-                            "description" : "A jungle/dnb song that I really enjoyed making",
-                            "path" : ""
-                        }
-                    ], 
-                    "4" : [
-                        {
-                            "title" : "tacemosewa",
-                            "description" : "the evil version of track one",
-                            "path" : ""
-                        }
-                    ]
+                    "track" : 1,
+                    "title" : "awesomecat",
+                    "description" : "the first song i made after watching a video about basic music theory",
+                    "path" : "/music/released/LogicDemos/songs/01_awesomecat.mp3"
+                },
+                {
+                    "track": 2,
+                    "title" : "Mess",
+                    "description" : "not gonna lie, i hate this song.",
+                    "path" : "/music/released/LogicDemos/songs/02_Mess.mp3"
+                },
+                {
+                    "track": 3,
+                    "title" : "I'm good at coming up with names",
+                    "description" : "A jungle/dnb song that I really enjoyed making",
+                    "path" : "/music/released/LogicDemos/songs/03_I'm-good-at-coming-up-with-names.mp3"
+                },
+                {
+                    "track": 4,
+                    "title" : "tacemosewa",
+                    "description" : "what if the first song was the theme for some bossfight in a low budget indie game?",
+                    "path" : "/music/released/LogicDemos/songs/04_tacemosewa.mp3"
                 }
             ]
-        },
-        {
-            "title" : "fake album 2 test things",
-            "description" : "A bunch of songs i decided to release made in the program Logic Pro, I don't use Logic Pro anymore as I do not use macOS anymore.",
-            "cover" : "/music/released/LogicDemos/cover.png"
-        },
-        {
-            "title" : "fake album 3 test things",
-            "description" : "A bunch of songs i decided to release made in the program Logic Pro, I don't use Logic Pro anymore as I do not use macOS anymore.",
-            "cover" : "/music/released/LogicDemos/cover.png"
         }
     ]
 }

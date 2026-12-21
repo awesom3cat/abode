@@ -1,0 +1,37 @@
+#cover {
+    width: 25%;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header img {
+    padding-left: 10%;
+}
+
+#description {
+    text-align: center;
+}
+
+.license {
+    text-align: center;
+}
+
+.button {
+    width: 88px;
+    height: 31px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        color: white;
+        background-color: #151515;
+    }
+
+    a {
+        color: rgb(192, 139, 242);
+    }
+}
