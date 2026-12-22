@@ -62,10 +62,61 @@ body {
 		padding: 3px 0px 3px 0px
 }
 
-a {
-    color: green;
+/* dumbass chrismas event stuff, one day i'll write a json slop system to handle events*/
+@keyframes one {
+    0% {
+        color: red;
+    }
+
+    49% {
+        color: red;
+    }
+
+    50% {
+        color: green;
+    }
+
+    100% {
+        color: green;
+    }
 }
 
+@keyframes two {
+    0% {
+        color: green;
+    }
+
+    49% {
+        color: green;
+    }
+
+    50% {
+        color: red;
+    }
+
+    100% {
+        color: red;
+    }
+}
+
+.blink {
+    animation: one 1s infinite;
+}
+
+.blink:nth-child(odd) {
+    animation: two 1s infinite;
+}
+
+a {
+    color: green;
+    animation: two 1s infinite;
+
+}
+
+a:nth-child(even) {
+    color: red;
+    animation: one 1s infinite;
+}
 
 button {
     padding: 1%;
